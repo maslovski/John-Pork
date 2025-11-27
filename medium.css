@@ -1,0 +1,40 @@
+/* min-width:768px */ /*zmienic ujlad sekcji miejsc do odiwedzenie z 1-kolumnowego na 2-kolumnowy na medium &768px)
+
+
+/* Od 768px – 2 kolumny */
+div.wszystkie_miejsca{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+div.jedno_miejsce{
+  width: 45%
+}
+div.wszystkie_kontakty{
+min-width: 900px;
+justify-content: space-around;
+display: flex;
+}
+
+div.wszystkie_komentarze{
+justify-content: space-around;
+display: flex;
+max-width: 900px;
+}
+
+section.map iframe {
+  max-width: 900px;
+  
+}
+div.newsletter_box {
+  max-width: 900px;
+  width: 100%;
+}
+section.newsletter{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}

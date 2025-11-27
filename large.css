@@ -1,0 +1,8 @@
+/* min-width:992px */
+
+div.wszystkie_miejsca{
+    max-width: 1200px;
+}
+div.jedno_miejsce{
+    width: 23%;
+}
